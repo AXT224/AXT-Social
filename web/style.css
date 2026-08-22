@@ -922,3 +922,184 @@ textarea.control-input {
   text-transform: uppercase;
   letter-spacing: 0.4px;
 }
+
+/* =========================================================
+   AXT SOCIAL — Premium UI Layer
+   ========================================================= */
+
+:root {
+  --bg-app: #070709;
+  --bg-sidebar: #0b0b0f;
+  --bg-card: #111116;
+  --bg-card-hover: #19191f;
+  --border-color: #24242c;
+
+  --primary: #8b5cf6;
+  --primary-hover: #7c3aed;
+
+  --text-main: #f5f5f7;
+  --text-muted: #8f8f9b;
+
+  --axt-glow: rgba(139, 92, 246, 0.18);
+}
+
+/* App background */
+body {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(139, 92, 246, 0.055), transparent 30%),
+    radial-gradient(circle at 85% 90%, rgba(99, 102, 241, 0.035), transparent 30%),
+    var(--bg-app);
+}
+
+/* Sidebar */
+.sidebar {
+  background: rgba(11, 11, 15, 0.96);
+  border-right: 1px solid rgba(255,255,255,0.07);
+  box-shadow: 12px 0 40px rgba(0,0,0,0.18);
+  backdrop-filter: blur(18px);
+}
+
+/* AXT brand */
+.brand h1 {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.brand-icon {
+  background: linear-gradient(135deg, #8b5cf6, #6366f1);
+  border-radius: 10px;
+  box-shadow: 0 0 24px var(--axt-glow);
+}
+
+/* Navigation */
+.nav-item {
+  border: 1px solid transparent;
+  transition:
+    background .18s ease,
+    color .18s ease,
+    border-color .18s ease,
+    transform .18s ease;
+}
+
+.nav-item:hover {
+  background: rgba(255,255,255,0.045);
+  border-color: rgba(255,255,255,0.06);
+  transform: translateX(2px);
+}
+
+.nav-item.active {
+  background: linear-gradient(
+    90deg,
+    rgba(139,92,246,.16),
+    rgba(139,92,246,.045)
+  );
+  border-color: rgba(139,92,246,.20);
+  box-shadow:
+    inset 3px 0 0 var(--primary),
+    0 4px 18px rgba(0,0,0,.12);
+  color: #fff;
+}
+
+.nav-item.active i {
+  color: #a78bfa;
+}
+
+/* Main content */
+.main-content {
+  background: transparent;
+}
+
+/* Cards */
+.card {
+  background: rgba(17,17,22,.88);
+  border: 1px solid rgba(255,255,255,.065);
+  border-radius: 14px;
+  box-shadow:
+    0 10px 35px rgba(0,0,0,.18),
+    inset 0 1px 0 rgba(255,255,255,.025);
+  backdrop-filter: blur(14px);
+  transition:
+    border-color .2s ease,
+    transform .2s ease,
+    box-shadow .2s ease;
+}
+
+.card:hover {
+  border-color: rgba(139,92,246,.18);
+  box-shadow:
+    0 14px 40px rgba(0,0,0,.22),
+    0 0 25px rgba(139,92,246,.035);
+}
+
+/* Buttons */
+button.primary,
+.control-btn.primary {
+  background: linear-gradient(135deg, #8b5cf6, #6366f1);
+  border: 1px solid rgba(167,139,250,.35);
+  box-shadow: 0 5px 18px rgba(99,102,241,.20);
+}
+
+button.primary:hover,
+.control-btn.primary:hover {
+  background: linear-gradient(135deg, #9b6cff, #7357f3);
+  box-shadow: 0 7px 24px rgba(99,102,241,.30);
+  transform: translateY(-1px);
+}
+
+/* Inputs */
+input,
+select,
+textarea,
+.control-input {
+  background: #0d0d12;
+  border-color: #292933;
+  color: var(--text-main);
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+.control-input:focus {
+  border-color: rgba(139,92,246,.65);
+  box-shadow: 0 0 0 3px rgba(139,92,246,.10);
+  outline: none;
+}
+
+/* Section headings */
+h1, h2, h3 {
+  letter-spacing: -0.025em;
+}
+
+/* Status badges */
+.status-badge {
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #292933;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b3b48;
+}
+
+/* AXT selection */
+::selection {
+  background: rgba(139,92,246,.30);
+  color: white;
+}
